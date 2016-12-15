@@ -46,3 +46,70 @@ Kuna enamus asju sai lahendatud pluginatega siis kirjeldame protsesse plugina pa
 16. Backup olemas!
 
 ![](http://i.imgur.com/nYItWcG.png)
+
+## Responsive kujundus, galerii ja kohanduvad pildid
+Responsive kujundus tuli kaasa koos WP teemaga, selle installimist pikemalt kirjeldama ei hakka. Valitud teema kannab nime Ultra ([Link](https://wordpress.org/themes/ultra/)). 
+
+Full screen
+![](http://imgur.com/RFt6p6L.png)
+
+Vähendatud ruumiga
+![](http://imgur.com/e905IRj.png)
+
+Vähendatud ruumiga menüü
+![](http://imgur.com/HLwKYju.png)
+
+Mobiilivaade
+![](http://imgur.com/R2TOZGW.png)
+
+Galerii jaoks sai tõmmatud pluginate library’st „Ape Gallery“ plugin. Peale selle aktiveerimist tekkis meil vasakpoolsesse admini menüüsse sellenimeline nupuke.
+
+![](http://imgur.com/bAZdDlP.png)
+
+Avades mainitud lehe, saime edasi luua uue galerii, kus sai muuta galerii välimust jne.
+
+![](http://imgur.com/muI2ydS.png)
+
+![](http://imgur.com/KkyOPHL.png)
+
+Galeriisse piltide lisamiseks, tuleb navigeerida Gallery Resource nupukese alla, kus avaneb tavaline WordPressi galerii aken, millega saab meie uuele galeriile pilte lisada. Hiljem sai lisatud uus nupp meie peamenüüsse, millega saab ligi äsja loodud galeriisse.
+
+![](http://imgur.com/DM7iaVk.png)
+
+![](http://imgur.com/AhUKEmh.png)
+
+![](http://imgur.com/YPO2MJH.png)
+
+![](http://imgur.com/xLM8pYV.png)
+
+## Näidissisu
+Meie veebilehel on staatiline avaleht. Lisaks genereerisime enda veebilehele Lorem ipsum teksti, millega tegime 5 blogipostitust ning ajaloo lehekülje. Samuti on olemas kontaktivorm ning üks katsetus teha pildipostitus. 
+
+Avaleht
+![](http://imgur.com/RFt6p6L.png)
+
+Lorem ipsum blogipostitused
+![](http://imgur.com/VluKnXC.png)
+
+Kontaktivorm
+![](http://imgur.com/UFKa1Af.png)
+
+## Post type
+Lisasime oma veebilehele plugina nimega RatingWidget, mis annab meile võimaluse lisada tähesüsteemi põhiselt hindamise funktsioon. Peale selle aktiveerimist tekkis samuti meie vasakpoolsesse adminipaneeli nupuke RatingWidget, millega saab ligi antud plugina olulisematele seadmetele. 
+
+![](http://imgur.com/vTEHRwQ.png)
+
+Sealt leiab Live Previewi, millega on kõik muudatused sulle kohe nähtavad, enne muudatuste sisseviimiseks. On olemas funktsioon, kus saab muuta näiteks tähtede arvu, värvi, suurust ja teksti, mis selle pluginaga kaasas käib. Samuti saab sorteerida selle kuvamist kindlate kategooriate järgi. 
+
+![](http://imgur.com/J2BSF4y.png)
+
+![](http://imgur.com/n8WWIh0.png)
+
+Navigeerides meie Pages menüü alla, saab ka igal lehel eraldi muuta selle ilmumist. Näiteks oli ka meie staatilisel kodulehel see tähesüsteem küljes, kuid mille me eemaldasime.
+
+![](http://imgur.com/RxqluMR.png)
+
+Hetkel on tähesüsteem nähtav ainult erinevatel blogipostitustel.
+
+![](http://imgur.com/xp2kuOR.png)
+
