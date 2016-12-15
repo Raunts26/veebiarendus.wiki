@@ -7,3 +7,19 @@ Erinevad pluginad mis lisasime
 * Google Analytics
 
 * Google Custom Search
+
+* Contact form 7
+
+* Custom Search Bar
+
+* Favicon by RealFaviconGenerator
+
+* Gallery Ape
+
+* Google XML Sitemaps
+
+* Meta Slider
+
+* WP-PostRatings
+
+* UpdraftPlus - Backup/Restore
