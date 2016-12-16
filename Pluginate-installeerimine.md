@@ -118,10 +118,36 @@ Hetkel on tähesüsteem nähtav ainult erinevatel blogipostitustel.
 
 Custom 404 lahendasime pluginaga, mis võimaldas siis lisada enda poolt valitud pilt sinna.
 
-![](https://gyazo.com/c54933b0c8aa8eef4048a6c6e4eab69c)
+![](http://imgur.com/tIXxJAe.png)
+
+![](http://imgur.com/6qNEB6I.png)
+
+## WP-Maintenance Mode
 
 Lisaks paigaldasime ka Maintenance mode, millega saab siis veebilehe deactivated-a, juhul kui admin tahab veebilehel muudatusi teha. 
 
-![](https://gyazo.com/141aa935d28c553c0b850b4905e7fe67)
+![](http://imgur.com/wpZQTza.png)
 
-![](https://gyazo.com/bdf1df1e4725c8c48f883d0e66858de2)
+![](http://imgur.com/hgUzaZP.png)
+
+![](http://imgur.com/rMLl0rU.png)
+
+
+## Google Analytics
+Google analyticsu paigaldasin tunnis tehtud näite järgi. Algus oli ikka sama, tuli valida veebileht mille peal testida ja seejärel andis google sulle kas tracking id või siis manuaalseks sisestamiseks scripti, mis tuli siis panna header.php sisse. Näitan siin allpool:
+
+![](http://imgur.com/U8VLPVz.png)
+
+![](http://imgur.com/LFgyz9d.png)
+
+![](http://imgur.com/yL5FoBK.png)
+
+## Google Custom Search
+Paigaldasime Google Custom Search, antud otsingumootori kodulehel sain ühe scripti, mis tuli siis panna vastavasse faili, kus sa tahtsid, et ta kuvaks seda otsingumootorit. Selle otsingumootori lisamine oli täiesti üllatavalt lihtne.
+
+![](http://imgur.com/Nba1RV9.png)
+
+![](http://imgur.com/lHyDRJD.png)
+
+![](http://imgur.com/4JqI7tD.png)
+
