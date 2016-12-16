@@ -113,3 +113,17 @@ Hetkel on tähesüsteem nähtav ainult erinevatel blogipostitustel.
 
 ![](http://imgur.com/xp2kuOR.png)
 
+
+Custom 404.php
+
+Custom 404 lahendasime pluginaga, mis võimaldas siis lisada enda poolt valitud pilt sinna.
+
+![](https://gyazo.com/c54933b0c8aa8eef4048a6c6e4eab69c)
+
+![](https://gyazo.com/400f5a1b7759689fb0803439d76b9789)
+
+Lisaks paigaldasime ka Maintenance mode, millega saab siis veebilehe deactivated-a, juhul kui admin tahab veebilehel muudatusi teha. 
+
+![](https://gyazo.com/141aa935d28c553c0b850b4905e7fe67)
+
+![](https://gyazo.com/bdf1df1e4725c8c48f883d0e66858de2)
