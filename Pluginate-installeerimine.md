@@ -134,7 +134,7 @@ Lisaks paigaldasime ka Maintenance mode, millega saab siis veebilehe deactivated
 
 
 ## Google Analytics
-Google analyticsu paigaldasin tunnis tehtud näite järgi. Algus oli ikka sama, tuli valida veebileht mille peal testida ja seejärel andis google sulle kas tracking id või siis manuaalseks sisestamiseks scripti, mis tuli siis panna header.php sisse. Näitan siin allpool:
+Google analyticsu paigaldasin tunnis tehtud näite järgi. Algus oli ikka sama, tuli valida veebileht mille peal testida ja seejärel andis google sulle kas tracking id või siis manuaalseks sisestamiseks scripti, mis tuli siis panna headerisse. Näitan siin allpool:
 
 ![](http://imgur.com/U8VLPVz.png)
 
